@@ -9,3 +9,8 @@
 
 ## 本周计划
 本周计划完成Git基础命令练习，掌握init、add、commit、branch、merge和push等操作。
+
+## 更新记录
+- 已完成README初始内容
+- 已补充项目用途与本周计划
+- 已准备合并notes功能分支
